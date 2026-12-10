@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Home · Jundo | 純度</title>
+
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="/css/reset.css">
+	<script src="script.js" defer></script>
+</head>
+<body>
+  <div class="grid-bg"></div>
+
+  <!-- Gradientes reutilizados pelas ilustrações dos produtos -->
+  <svg class="svg-defs" width="0" height="0" aria-hidden="true" focusable="false">
+    <defs>
+      <linearGradient id="gAqua" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#8be2ff"/>
+        <stop offset="0.55" stop-color="#00A8E8"/>
+        <stop offset="1" stop-color="#0086bf"/>
+      </linearGradient>
+      <linearGradient id="gLime" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#c4f5a3"/>
+        <stop offset="0.55" stop-color="#7ED957"/>
+        <stop offset="1" stop-color="#4fb32b"/>
+      </linearGradient>
+      <linearGradient id="gSilver" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#ffffff"/>
+        <stop offset="0.6" stop-color="#d3e1ec"/>
+        <stop offset="1" stop-color="#9fb6c8"/>
+      </linearGradient>
+      <linearGradient id="gGlass" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#ffffff" stop-opacity="0.95"/>
+        <stop offset="1" stop-color="#b6e8ff" stop-opacity="0.65"/>
+      </linearGradient>
+      <linearGradient id="gLens" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#0B2A3C"/>
+        <stop offset="1" stop-color="#0a6f9f"/>
+      </linearGradient>
+    </defs>
+  </svg>
+
+  	<!-- === NAVBAR === -->
+  	<header class="header glass">
+        <a class="logo" href="#/home" aria-label="Aero Store — ir para a Home">
+          <img src="/img/jundo1.png" class="logo__mark" aria-hidden="true"></img>
+          <span class="logo__name">Jundo</span>
+        </a>
+
+        <nav class="nav" aria-label="Principal">
+          <a class="nav__link" href="#/home" data-route="home">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 11.5 12 5l8 6.5V19a1 1 0 0 1-1 1h-4v-5H9v5H5a1 1 0 0 1-1-1z"/></svg>
+            <span class="nav__label">Home</span>
+          </a>
+          <a class="nav__link" href="#/produtos" data-route="produtos">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="4" y="4" width="6.5" height="6.5" rx="2"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="2"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="2"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="2"/></svg>
+            <span class="nav__label">Produtos</span>
+          </a>
+          <a class="nav__link" href="#/carrinho" data-route="carrinho">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 8h12l1 12H5z"/><path d="M9 8a3 3 0 0 1 6 0"/></svg>
+            <span class="nav__label">Carrinho</span>
+            <span class="nav__item-counter" data-cart-count hidden>0</span>
+            <span class="sr-only" data-cart-sr></span>
+          </a>
+        </nav>
+  	</header>
+
+  	<main id="main" class="main" tabindex="-1">
+
+    <!-- === HOME === -->
+    <section class="view" data-view="home" hidden>
+      <div class="hero">
+        <div class="hero__content">
+          <h1 class="hero__title">Sua pele pura<br><span class="hero__accent">como nunca antes</span></h1>
+          <p class="hero__lead">
+            A Jundo é uma marca japonesa de cosméticos desenvolvida 
+            para restaurar a pele a sua condição natural.<br>
+            Usando técnicas milenares, oferecemos os melhores 
+            tratamentos naturais para seu bem estar.
+          </p>
+          <a class="btn btn--glossy btn--lg" href="#/produtos">Descubra</a>
+        </div>
+
+        <div class="hero__visual" aria-hidden="true">
+          <div class="orb"></div>
+          <div class="hero__tile glass">
+            <div class="hero__tile-art" data-art="headphones"></div>
+            <p class="hero__tile-name">Hidratante Sei Lá</p>
+            <p class="hero__tile-sub">Leveza extrema</p>
+          </div>
+          <span class="hero__chip glass">Linha Jade</span>
+        </div>
+      </div>
+
+      <section class="section" aria-labelledby="cat-title">
+        <h2 class="section__title" id="cat-title">Explore nossos produtos</h2>
+        <p class="section__lead">
+          Há diversas categorias para todo tipo de pessoa.
+          Escolha a sua.
+        </p>
+
+        <div class="cards">
+          <a class="card-cat glass" href="#/produtos" data-category="Tech">
+            <span class="icon-bubble icon-bubble jade" aria-hidden="true">
+              <svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="4" width="18" height="12" rx="2.5"/><path d="M8 20h8M12 16v4"/></svg>
+            </span>
+            <h3>Jade</h3>
+            <p>Uma rotina intensa requer cuidados intensos.</p>
+            <span class="card-cat__more">Ver produtos <span aria-hidden="true">→</span></span>
+          </a>
+
+          <a class="card-cat glass" href="#/produtos" data-category="Lifestyle">
+            <span class="icon-bubble icon-bubble lotus" aria-hidden="true">
+              <svg viewBox="0 0 24 24" focusable="false"><path d="M5 19c0-8 5-14 15-14 0 10-6 15-14 15"/><path d="M5 19c3-5 6-8 10-10"/></svg>
+            </span>
+            <h3>Lótus</h3>
+            <p>Descrição</p>
+            <span class="card-cat__more">Ver produtos <span aria-hidden="true">→</span></span>
+          </a>
+
+          <a class="card-cat glass" href="#/produtos" data-category="Acessórios">
+            <span class="icon-bubble icon-bubble neko" aria-hidden="true">
+              <svg viewBox="0 0 24 24" focusable="false"><path d="M6 8h12l1 12H5z"/><path d="M9 8a3 3 0 0 1 6 0"/></svg>
+            </span>
+            <h3>Neko</h3>
+            <p>Descrição</p>
+            <span class="card-cat__more">Ver produtos <span aria-hidden="true">→</span></span>
+          </a>
+        </div>
+      </section>
+    </section>
+
+    <!-- === PRODUCTS === -->
+    <section class="view" data-view="produtos" hidden>
+      <header class="view__head">
+        <h2 class="section__title">Produtos</h2>
+        <p class="view__lead">Escolha por categoria ou busque pelo nome.</p>
+      </header>
+
+      <div class="toolbar glass">
+        <div class="filters" role="group" aria-label="Filtrar por categoria"> <!--café, quero um scroll aqui-->
+          <button type="button" class="btn btn--glossy is-active" data-filter="Todos" aria-pressed="true">Todos</button>
+          <button type="button" class="btn btn--glossy" data-filter="Tech" aria-pressed="false">Jade</button> <!--janta nesses data filter-->
+          <button type="button" class="btn btn--glossy" data-filter="Lifestyle" aria-pressed="false">Lótus</button>
+          <button type="button" class="btn btn--glossy" data-filter="Acessórios" aria-pressed="false">Neko</button>
+        </div>
+
+        <div class="search">
+          <label class="sr-only" for="search-input">Buscar produtos</label>
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4 4"/></svg>
+          <input id="search-input" type="search" placeholder="Buscar produtos…" autocomplete="off">
+        </div>
+      </div>
+
+      <p class="results" id="results-count" role="status" aria-live="polite"></p>
+
+      <div class="grid" id="product-grid"></div>
+
+      <div class="empty glass" id="catalog-empty" hidden>
+        <div class="empty__art" data-art="bag" aria-hidden="true"></div>
+        <h2 class="empty__title">Nenhum produto encontrado</h2>
+        <p class="empty__text">Tente outro termo ou volte para todas as categorias.</p>
+        <button type="button" class="btn btn--glossy" id="clear-filters"><span class="btn__label">Limpar filtros</span></button>
+      </div>
+    </section>
+
+    <!-- === CART === -->
+    <section class="view" data-view="carrinho" hidden>
+      <header class="view__head">
+        <h2 class="section__title">Seu carrinho</h2>
+        <p class="view__lead" id="cart-lead">Revise os itens antes de finalizar.</p>
+      </header>
+
+      <div class="cart-layout" id="cart-layout">
+        <ul class="cart-list" id="cart-list"></ul>
+
+        <aside class="summary glass" aria-labelledby="summary-title">
+          <h2 class="summary__title" id="summary-title">Resumo do pedido</h2>
+
+          <dl class="summary__rows">
+            <div class="summary__row"><dt>Subtotal</dt><dd id="sum-subtotal">R$ 0,00</dd></div>
+            <div class="summary__row"><dt>Frete</dt><dd id="sum-shipping">—</dd></div>
+            <div class="summary__row summary__row--total"><dt>Total</dt><dd id="sum-total">R$ 0,00</dd></div>
+          </dl>
+
+          <div class="meter" aria-hidden="true"><span id="ship-bar"></span></div>
+          <p class="summary__note" id="ship-note"></p>
+
+          <button type="button" class="btn btn--glossy btn--block btn--lg" id="checkout-btn"><span class="btn__label">Finalizar Compra</span></button>
+          <a class="summary__link" href="#/produtos">Continuar comprando</a>
+        </aside>
+      </div>
+
+      <div class="empty glass" id="cart-empty" hidden>
+        <div class="empty__art" data-art="bag" aria-hidden="true"></div>
+        <h2 class="empty__title">Seu carrinho está vazio</h2>
+        <a class="btn btn--lg btn--glossy" href="#/produtos"><span class="btn__label">Voltar ao catálogo</span></a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- === MODAL === -->
+  <dialog class="modal" id="order-dialog" aria-labelledby="order-title">
+    <div class="modal__content">
+      <div class="modal__icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" focusable="false"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>
+      </div>
+      <h2 class="modal__title" id="order-title">Pedido confirmado!</h2>
+      <p class="modal__text">Obrigado pela compra. Enviamos os detalhes para o seu e-mail.</p>
+
+      <dl class="modal__rows">
+        <div><dt>Nº do pedido</dt><dd id="order-number">—</dd></div>
+        <div><dt>Itens</dt><dd id="order-items">—</dd></div>
+        <div><dt>Total</dt><dd id="order-total">—</dd></div>
+      </dl>
+
+      <form method="dialog">
+        <button class="btn btn--glossy btn--lg btn--block" value="ok"><span class="btn__label">Continuar comprando</span></button>
+      </form>
+    </div>
+  </dialog>
+
+  <div class="sr-only" id="announcer" role="status" aria-live="polite"></div>
+</body>
+</html>
