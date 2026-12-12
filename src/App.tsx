@@ -4,6 +4,7 @@ import { lazy, Suspense } from 'react';
 import { BrowserRouter, Routes, Route } from 'react-router';
 import Navbar from './components/Navbar';
 import './styles/global.css'
+import './styles/animations.css'
 
 const Home = lazy(() => import('./pages/Home'));
 const Produtos = lazy(() => import('./pages/Products'));
