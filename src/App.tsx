@@ -15,6 +15,7 @@ function App() {
       <BrowserRouter>
 				<Suspense fallback={<p>Carregando tela...</p>}>	
 					<main>
+						<div className='grid-bg'></div>
 						<Navbar />
 						<Routes>
 							<Route path="/" element={<Home />} />
