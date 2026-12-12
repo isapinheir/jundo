@@ -1,10 +1,11 @@
 import styled from 'styled-components';
 import theme from '../theme'
+import { Button } from './Button';
 
 export function Hero() {
   return (
     <HeroSection>
-      <HeroContent>
+      <div>
         <HeroTitle>
           Sua pele pura
           <br />
@@ -18,10 +19,10 @@ export function Hero() {
 					para seu bem estar.
         </HeroLead>
         
-        <ActionButton href="#/produtos">
+        <Button href="#/produtos" $size='lg'>
           Descubra
-        </ActionButton>
-      </HeroContent>
+        </Button>
+      </div>
 
       <HeroVisual aria-hidden="true">
         <Orb />
@@ -62,10 +63,6 @@ const HeroSection = styled.div`
 		gap: 2.25rem;
 		padding: 56px 56px;
 	}
-`;
-
-const HeroContent = styled.div`
-  /* Container de conteúdo */
 `;
 
 const HeroTitle = styled.h1`
@@ -109,31 +106,6 @@ const HeroLead = styled.p`
 	}
 `;
 
-// Estilização base combinando .btn, .btn--glossy e .btn--lg
-const ActionButton = styled.a`
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  padding: 0.9rem 2rem;
-  border-radius: var(--radius-pill, 9999px);
-  font-weight: 700;
-  font-size: 1rem;
-  text-decoration: none;
-  color: #ffffff;
-  background: linear-gradient(180deg, #3e9a22 0%, #2a7015 100%);
-  box-shadow: 
-    0 10px 20px rgba(62, 154, 34, 0.25),
-    inset 0 1px 1px rgba(255, 255, 255, 0.5);
-  transition: transform 0.2s ease, box-shadow 0.2s ease;
-
-  &:hover {
-    transform: translateY(-2px);
-    box-shadow: 
-      0 14px 24px rgba(62, 154, 34, 0.35),
-      inset 0 1px 1px rgba(255, 255, 255, 0.6);
-  }
-`;
-
 const HeroVisual = styled.div`
   position: relative;
   min-height: 15rem;
@@ -171,7 +143,6 @@ const Orb = styled.div`
   }
 `;
 
-// Inclui o efeito .glass (glassmorphism)
 const HeroTile = styled.div`
   position: absolute;
   left: 50%;
@@ -181,14 +152,8 @@ const HeroTile = styled.div`
   padding: 0.75rem 0.75rem 0.8rem;
   border-radius: var(--radius-md, 16px);
   text-align: center;
-  
-  /* Efeito Glass */
-  background: rgba(255, 255, 255, 0.55);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
-  border: 1px solid rgba(255, 255, 255, 0.7);
-  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.06);
-
+  ${theme.styles.glass}
+	
 	@media(min-width: ${theme.breakpoints.lg}){
 		width: 170px; 
 		transform: translateX(10%);
@@ -216,7 +181,6 @@ const HeroTileSub = styled.p`
   margin: 0;
 `;
 
-// Inclui o efeito .glass (glassmorphism)
 const HeroChip = styled.span`
   position: absolute;
   top: 0.3rem;
@@ -226,12 +190,7 @@ const HeroChip = styled.span`
   font-size: 0.8rem;
   font-weight: 700;
 
-  /* Efeito Glass */
-  background: rgba(255, 255, 255, 0.55);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
-  border: 1px solid rgba(255, 255, 255, 0.7);
-  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.05);
+  ${theme.styles.glass}
 `;
 
 export default Hero;
