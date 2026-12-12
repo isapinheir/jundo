@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=Kalnia:wght@100..700&display=swap&family=Fira+Mono:wght@400;500;700');
+
 :root {
 	--white: #fafafa;
 	--beige: #F5E2C7;
@@ -56,6 +58,8 @@ main{
   padding: calc(var(--header-h) + 3.2rem) var(--gutter) 3.5rem;
   outline: none;
 }
+
+
 h1, h2, h3, p, dl, dd, ul {
 	margin: 0; padding: 0;
 }

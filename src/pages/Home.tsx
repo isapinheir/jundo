@@ -1,3 +1,9 @@
-export default function Home(){
-    return(<p>Home :)</p>);
+import Hero from "../components/Hero";
+
+export default function Home() {
+	return (
+		<section className="view">
+			<Hero />
+		</section>
+	);
 }
