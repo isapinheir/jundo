@@ -48,13 +48,7 @@ const Header = styled.header` // not centralized??
   align-items: center;
   justify-content: space-between;
   gap: .5rem;  
-
-  // glass effect
-  background: var(--glass-bg);
-  border: 1px solid var(--glass-border);
-  box-shadow: var(--shadow-soft), var(--glass-inset);
-  -webkit-backdrop-filter: var(--glass-blur);
-  backdrop-filter: var(--glass-blur);
+  ${theme.styles.glass};
 `
 const Logo = styled.img `
   width: 3rem;
