@@ -43,7 +43,6 @@ const HeroSection = styled.div`
   position: relative;
   overflow: hidden;
   padding: 2rem;
-  margin-bottom: 4rem;
   border-radius: var(--radius-lg, 24px);
   border: 1px solid rgba(255, 255, 255, 0.9);
   background:
